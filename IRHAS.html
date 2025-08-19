@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk Panel</title>
+  <style>
+    body {
+      background: #0a0a0a;
+      color: #008080;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .card {
+      background: #FFFFFF;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      text-align: left;
+    }
+    .btn {
+      display: inline-block;
+      background: #;
+      color: #000;
+      padding: 10px 15px;
+      margin: 10px 5px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>IRHAS STORE MENYEDIAKAN</h1>
+
+  <div class="card">
+    <h3>MURBAND</h3>
+    <p>MURBAND 10K</p>
+    <p>PT MURBAND 20K</p>
+    <p>OWNER MURBAND 35K</p>
+    <p></p></p>
+  </div>
+
+  <div class="card">
+    <h3>JASA BAND NOMOR</h3>
+    <p>SPAM : 10K</p>
+    <p>PERMANEN TINJAU : 20K </p>
+    <p>PERMANEN BATU : 35K</p>
+  </div>
+
+  <div class="card">
+    <h3>SCRIPT / SC</h3>
+    <p>SC CPanel: 10K</p>
+    <p>SC Bug: 30K func dari lu</p>
+    <p>SC Push Kontak</p>
+  </div>
+
+  <button class="btn" onclick="copyPayment()">SALIN NO PAYMENT</button>
+  <button class="btn" onclick="kirimWhatsApp()">KIRIM SS BUKTI TF</button>
+
+  <script>
+    // nomor payment (bisa kamu ganti sesuai kebutuhan)
+    const noPayment = "085397331126 (DANA)";
+
+    // fungsi salin ke clipboard
+    function copyPayment() {
+      navigator.clipboard.writeText(noPayment).then(() => {
+        alert("Nomor payment berhasil disalin: " + noPayment);
+      });
+    }
+
+    // fungsi kirim WhatsApp (ganti nomor tujuan WA di bawah)
+    function kirimWhatsApp() {
+      const nomorWA = "62895806304729"; // ganti dengan nomor WhatsApp tujuan
+      const pesan = "Halo, saya sudah transfer. Berikut bukti SS saya.";
+      const url = `https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
